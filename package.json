@@ -58,7 +58,7 @@
         "tsdown": "^0.23.7",
         "tsdown-preset": "^1.0.6",
         "tsx": "^4.23.15",
-        "typescript": "^5.9.3"
+        "typescript": "^6.0.3"
     },
     "simple-git-hooks": {
         "pre-commit": "npx lint-staged",
