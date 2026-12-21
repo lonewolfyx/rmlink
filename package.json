@@ -43,19 +43,19 @@
         "citty": "^0.2.2",
         "defu": "^6.1.7",
         "find-up": "^8.0.0",
-        "glob": "^15.0.5",
+        "glob": "^15.0.9",
         "jiti": "^2.7.0",
-        "tinyexec": "^1.5.1"
+        "tinyexec": "^1.6.0"
     },
     "devDependencies": {
         "@antfu/eslint-config": "^7.7.3",
         "@lonewolfyx/tsconfig": "^0.0.6",
         "@types/node": "^26.6.12",
         "eslint": "^9.39.5",
-        "lint-staged": "^17.7.0",
+        "lint-staged": "^17.7.1",
         "picocolors": "^1.1.1",
         "simple-git-hooks": "^2.14.0",
-        "tsdown": "^0.23.10",
+        "tsdown": "^0.23.11",
         "tsdown-preset": "^1.0.6",
         "tsx": "^4.23.16",
         "typescript": "^6.0.3"
